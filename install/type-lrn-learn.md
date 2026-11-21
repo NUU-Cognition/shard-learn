@@ -15,7 +15,6 @@ Pedagogically optimized educational content. Learning reports teach concepts thr
 |----------|-------|
 | Tag | `#lrn/learning` |
 | Location | `Mesh/Types/Learn/` |
-| Archive | `Mesh/Archive/Learn/` |
 | Naming | `(Learn) NNN [Name].md` |
 | Numbering | `flint helper type newnumber Learn` |
 
