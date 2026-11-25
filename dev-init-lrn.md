@@ -38,12 +38,6 @@ Each learning report follows a strict structure that builds understanding increm
 | `active` | Published, available for learning |
 | `archived` | Outdated or superseded |
 
-## Dashboards
-
-| Dashboard | Purpose |
-|-----------|---------|
-| `(Dashboard) Learn.md` | Index of all learning reports |
-
 ## Templates
 
 | Template | File | Purpose |

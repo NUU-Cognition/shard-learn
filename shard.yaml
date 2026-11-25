@@ -14,10 +14,5 @@ types:
   - name: Learning Report
     source: type-lrn-learn.md
 
-install:
-  - source: inst-lrn-dashboard.md
-    dest: Mesh/(Dashboard) Learn.md
-    mode: once
-
 folders:
   - Mesh/Types/Learn/

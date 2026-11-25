@@ -69,11 +69,9 @@ Fix any issues found.
 ## Stage 5: Publish
 
 1. Update status from `draft` to `active`
-2. Add to `(Dashboard) Learn.md` if it exists
-3. Link from related documents if applicable
+2. Link from related documents if applicable
 
 # Output
 
 - Published learning report with status `active`
-- Indexed in dashboard
 - Ready for readers
